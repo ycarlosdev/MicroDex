@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Dependencias y herramientas de build
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Configuración local y  secretos
+.env
+.env.*
+!.env.example
+
+# Base de datos local
+*.sqlite
+*.sqlite3
+*.db
+instance/*
+!instance/.gitkeep
+
+# Migraciones generadas
+migrations/versions/*.pyc
+
+# Pruebas y cobertura
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Logs
+*.log
+
+# IDE y editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db
